@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <title>منصة يوم عرفة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-title">يوم عرفة</h1>
+
+    <div class="nav-container">
+        <button class="schedule-btn" onclick="show('جدول')">استغل يومك</button>
+        <div class="marquee-wrapper">
+            <div class="nav-bar">
+                <div class="menu-item" onclick="show('صيام')">صيام عرفة</div>
+                <div class="menu-item" onclick="show('تكبير')">تكبير العيد</div>
+                <div class="menu-item" onclick="show('دعاء')">أدعية عرفة</div>
+                <div class="menu-item" onclick="show('استغفار')">سيد الاستغفار</div>
+                <div class="menu-item" onclick="show('ذكر')">أذكار</div>
+                <div class="menu-item" onclick="show('توبة')">التوبة</div>
+                <div class="menu-item" onclick="show('تجديد')">تجديد العهد</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card" id="content-card">
+        <h2>أهلاً بك في رحاب يوم عرفة</h2>
+        <p style="font-size: 1.5rem; color: #ffd700;">"خير يوم طلعت عليه الشمس"</p>
+        <div class="text-box" style="text-align: center;">
+            أخي الحبيب، اصطفاك الله لتدرك هذا اليوم العظيم. اجعل قلبك حاضراً، ونيتك صادقة. لا تخرج من هذا اليوم إلا وقد غُفر ذنبك، وانشرح صدرك، واستجيبت دعوتك.
+        </div>
+    </div>
+
+    <img src="c:\Users\top\Downloads\Gemini_Generated_Image_sv58oisv58oisv58-removebg-preview (1).png" 
+     style="position: fixed; bottom: 20px; right: 20px; width: 150px; z-index: 100;" 
+     alt="صورة اليمين">
+
+<img src="c:\Users\top\Downloads\Gemini_Generated_Image_sv58oisv58oisv58-removebg-preview (1).png" 
+     style="position: fixed; bottom: 20px; left: 20px; width: 150px; z-index: 100;" 
+     alt="صورة الشمال">
+        const content = {
+            'صيام': '<h2>فضل صيام عرفة</h2><div class="text-box">"صيام يوم عرفة أحتسب على الله أن يكفر السنة التي قبله والباقية".. عامان كاملان من الذنوب تُغفر بصيام يوم واحد، فاجعل نيتك خالصة لله.</div>',
+            'تكبير': `<h2>تكبير العيد</h2><div class="text-box">"الله أكبر، الله أكبر، لا إله إلا الله، الله أكبر، الله أكبر ولله الحمد".<br>
+                <a href="https://youtube.com/shorts/QbuLnB0CY40?si=m2A0hcabLwY_nQw1" target="_blank" class="video-btn">🎥 اسمع تكبيرات الحرم</a></div>`,
+            'دعاء': '<h2>أدعية عرفة</h2><div class="text-box">"اللهم آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار.. اللهم إني ظلمت نفسي ظلماً كثيراً ولا يغفر الذنوب إلا أنت، فاغفر لي مغفرة من عندك وارحمني".</div>',
+            'استغفار': '<h2>سيد الاستغفار</h2><div class="text-box">"اللهم أنت ربي لا إله إلا أنت خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت".. هي مفتاح أبواب السماء المغلقة.</div>',
+            'ذكر': '<h2>أذكار جليلة</h2><div class="text-box">أفضل الذكر: "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير".. كررها مئات المرات فهي تملأ ميزانك نوراً.</div>',
+            'توبة': '<h2>التوبة الصادقة</h2><div class="text-box">"يا أيها الذين آمنوا توبوا إلى الله توبة نصوحاً".. طهّر قلبك من الغل والحسد، واجعل توبتك بداية لحياة جديدة مع الله.</div>',
+            'تجديد': '<h2>تجديد العهد</h2><div class="text-box">"اللهم إني أعاهدك على الثبات على طاعتك، واجعل قلبي معلقاً بك وحدك".. هذا العهد هو أمانك في زمن الفتن.</div>',
+            'جدول': `<h2>استغل يومك</h2><div class="text-box">
+                <div class="check-item"><input type="checkbox"> صلاة الفجر والأذكار</div>
+                <div class="check-item"><input type="checkbox"> صلاة الضحى وقراءة القرآن</div>
+                <div class="check-item"><input type="checkbox"> التهليل والتسبيح</div>
+                <div class="check-item"><input type="checkbox"> صلاة الظهر والاستغفار</div>
+                <div class="check-item"><input type="checkbox"> ساعة الدعاء (بين الظهر والمغرب)</div>
+                <div class="check-item"><input type="checkbox"> الإفطار والحمد لله</div>
+            </div>`
+        };
+    <script src="ob.js"></script>
+</body>
+</html>
